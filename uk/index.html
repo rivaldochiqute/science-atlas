@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALL OF SCIENCE IN 100 MAPS · The Science Atlas</title>
+<meta name="description" content="🔬 Make science simple! ✨ 🧠 100 one-page maps to understand, study and review biology, chemistry, physics and Earth science in a visual, clear and practical way.">
+<meta property="og:title" content="ALL OF SCIENCE IN 100 MAPS">
+<meta property="og:description" content="🔬 Make science simple! ✨ 🧠 100 one-page maps to understand, study and review biology, chemistry, physics and Earth science in a visual, clear and practical way.">
+<meta property="og:image" content="https://science-atlas-livid.vercel.app/assets/hero.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://science-atlas-livid.vercel.app/uk">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#33405A;background:#fff;line-height:1.6}
+h1,h2,h3{font-family:Lexend,system-ui,sans-serif;color:#1A2747;letter-spacing:-.015em;line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4vw,38px)}
+p{margin:0}
+a{color:#047857}
+img{max-width:100%;height:auto;display:block}
+.hl{background:linear-gradient(transparent 58%,#FDE68A 58%);padding:0 4px}
+.bar{background:#1A2747;color:#fff;text-align:center;font-size:13px;font-weight:700;padding:10px 16px;letter-spacing:.02em}
+section{padding:64px 20px}
+.blue{background:#EEF3FF}.cream{background:#FFFBF0}
+.col{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.wide{max-width:860px}
+.center{align-items:center;text-align:center}
+.pill{background:#FEF3C7;color:#1A2747;font-size:13px;font-weight:600;border-radius:999px;padding:7px 16px}
+.cta{display:block;width:100%;max-width:520px;margin:0 auto;background:#047857;color:#fff;text-decoration:none;padding:20px 24px;border-radius:999px;font-weight:800;font-size:18px;text-align:center;box-shadow:0 6px 0 #065F46}
+.cta:hover{background:#065F46;color:#fff}
+.muted{font-size:14px;color:#5B6680}
+.trust{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.card{background:#fff;border-radius:14px;padding:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;text-align:left;width:100%}
+.price{font-family:Lexend,sans-serif;font-weight:800;color:#047857;line-height:1}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.tab{background:#fff;color:#1A2747;border:2px solid #1A2747;border-radius:999px;padding:10px 18px;font:700 15px Inter,sans-serif;min-height:44px;cursor:pointer}
+.tab[aria-pressed="true"]{background:#1A2747;color:#fff}
+[data-who]{display:none;flex-direction:column;gap:12px}
+body.teacher [data-who="teacher"],body.parent [data-who="parent"]{display:flex}
+.pain{background:#fff;border-left:4px solid #DC2626;border-radius:8px;padding:14px 16px}
+.carousel{position:relative;width:100%}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 20px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 300px;height:450px;background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(26,39,71,.10);padding:8px;scroll-snap-align:start}
+.slide img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:#fff;border:none;box-shadow:0 4px 14px rgba(26,39,71,.18);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.arrow.l{left:-12px}.arrow.r{right:-12px}
+.mod{background:#fff;border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:center}
+.mod b{flex:0 0 auto;background:#D1FAE5;color:#065F46;font-size:13px;border-radius:999px;padding:6px 12px}
+.mod span{font-weight:600;color:#1A2747}
+.use{background:#EEF3FF;border-radius:14px;padding:18px}
+.use h3{font-size:19px;margin-bottom:6px}
+.bonus{background:#fff;border-radius:16px;padding:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.bonus img{flex:0 0 140px;width:140px}
+.bonus div{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.tagb{font-size:13px;font-weight:700;color:#047857}
+.offer{max-width:600px;margin:0 auto;background:#fff;border:3px solid #047857;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #CBD5E1;padding-bottom:12px}
+details{background:#fff;border-radius:12px;padding:16px 18px}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:10px}
+.faqh{font-size:13px;font-weight:800;color:#047857;margin-top:6px}
+footer{border-top:1px solid #E2E8F0;padding:24px 20px 96px;text-align:center;font-size:14px;color:#5B6680}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E2E8F0;box-shadow:0 -6px 20px rgba(26,39,71,.08);padding:10px 16px;display:flex;justify-content:center;align-items:center;gap:16px;z-index:10}
+.sticky a{background:#047857;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:800;font-size:15px}
+</style>
+</head>
+<body class="teacher">
+
+<div class="bar">LAUNCH PRICE: £22.23 + 3 FREE BONUSES</div>
+
+<section>
+<div class="col center">
+<div class="pill">For students, parents &amp; teachers · Printable PDF</div>
+<h1 style="font-size:clamp(34px,5vw,52px)">The <span class="hl">simplest way</span> to learn and <span class="hl">teach</span> science.</h1>
+<p style="font-size:18px;max-width:620px">100 one-page maps covering secondary-school biology, chemistry, physics and Earth science. Visual, organised and ready whenever a question comes up.</p>
+<img src="/assets/hero.jpg" alt="Spiral-bound science map book open on a desk, with a laptop and a phone showing more maps" width="1200" height="1200" style="width:100%;max-width:520px;height:auto;margin:0 auto;border-radius:22px;box-shadow:0 12px 32px rgba(26,39,71,.14)">
+<div><div class="muted">Launch price</div><div class="price" style="font-size:48px">£22.23</div></div>
+<a class="cta" href="https://mentora.ao/produto/be06bd0c-7874-4877-9f85-25aa8935baae">I WANT THE 100 MAPS →</a>
+<div class="trust muted"><span>PDF for phone, tablet or computer</span><span>· Printable</span><span>· 30-day guarantee</span></div>
+</div>
+</section>
+
+<section class="blue">
+<div class="col wide center">
+<h2>Here’s a look inside</h2>
+<p style="font-size:17px;max-width:620px">Every map fits one topic on one page: the main idea, a labelled diagram, the key words and the mistakes that lose marks. No walls of text.</p>
+<div class="carousel">
+<div class="track" id="track">
+<div class="slide"><img src="/assets/map09.jpg" alt="Map 09: Animal and plant cells" loading="lazy"></div>
+<div class="slide"><img src="/assets/map18.jpg" alt="Map 18: Photosynthesis" loading="lazy"></div>
+<div class="slide"><img src="/assets/map29.jpg" alt="Map 29: Natural selection" loading="lazy"></div>
+<div class="slide"><img src="/assets/map61.jpg" alt="Map 61: The periodic table" loading="lazy"></div>
+<div class="slide"><img src="/assets/map72.jpg" alt="Map 72: Acids, alkalis and pH" loading="lazy"></div>
+<div class="slide"><img src="/assets/map89.jpg" alt="Map 89: Current, voltage and resistance" loading="lazy"></div>
+</div>
+<button class="arrow l" aria-label="Previous map" onclick="slide(-1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A2747" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button class="arrow r" aria-label="Next map" onclick="slide(1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A2747" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+<div class="muted">Swipe to see more →</div>
+<h2 style="font-size:clamp(24px,3.4vw,32px);margin-top:24px">Made for UK classrooms. Not another revision guide nobody opens.</h2>
+<div class="grid3">
+<div class="card">🇬🇧 The core science topics students meet from Year 7 to Year 11, from cells to circuits to the solar system.</div>
+<div class="card">🇬🇧 British English and metric units throughout, the way it’s taught in UK schools.</div>
+<div class="card">🇬🇧 The diagrams, equations and key words that come up again and again in tests and mocks.</div>
+</div>
+<a class="cta" href="https://mentora.ao/produto/be06bd0c-7874-4877-9f85-25aa8935baae">I WANT THE 100 MAPS →</a>
+</div>
+</section>
+
+<section class="cream">
+<div class="col">
+<div class="tabs"><button class="tab" data-set="teacher" aria-pressed="true">👩‍🏫 I’m a teacher</button><button class="tab" data-set="parent" aria-pressed="false">👪 I’m a parent</button></div>
+<h2 style="text-align:center">Does any of this sound familiar?</h2>
+<div data-who="teacher"><b style="color:#1A2747">If you teach or tutor science:</b>
+<div class="pain">You explain a topic, the class nods, and a week later it’s as if they never saw it.</div>
+<div class="pain">Your evenings go on building summary sheets and slides from scratch.</div>
+<div class="pain">Students who missed a lesson have nothing clear to catch up from.</div></div>
+<div data-who="parent"><b style="color:#1A2747">If you’re a mum or dad:</b>
+<div class="pain">Your child asks for help and you can’t remember how photosynthesis or circuits work.</div>
+<div class="pain">They read the chapter three times and still freeze when the test arrives.</div>
+<div class="pain">Their notes are half-finished, so there’s nothing clear to revise from.</div></div>
+<div class="card" style="border:2px solid #047857;text-align:center;padding:22px"><h3 style="font-size:22px;margin-bottom:8px">It isn’t the student’s fault. And it isn’t yours.</h3><p>Textbooks spread one idea over pages of text. What’s missing is the whole picture on one page they can come back to.</p></div>
+</div>
+</section>
+
+<section class="blue">
+<div class="col">
+<h2 style="text-align:center">The answer: secondary-school science in 100 maps</h2>
+<p style="font-size:17px;text-align:center">A digital book of 100 maps in 9 modules. When a question comes up, open the map for that topic and it’s all there: what it is, how it works, the key words and examples.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="mod"><b>8 maps</b><span>Module 1 · Working scientifically</span></div>
+<div class="mod"><b>14 maps</b><span>Module 2 · Cells &amp; living things</span></div>
+<div class="mod"><b>10 maps</b><span>Module 3 · Genetics &amp; evolution</span></div>
+<div class="mod"><b>14 maps</b><span>Module 4 · The human body &amp; health</span></div>
+<div class="mod"><b>8 maps</b><span>Module 5 · Ecosystems</span></div>
+<div class="mod"><b>14 maps</b><span>Module 6 · Matter &amp; the periodic table</span></div>
+<div class="mod"><b>10 maps</b><span>Module 7 · Chemical reactions</span></div>
+<div class="mod"><b>12 maps</b><span>Module 8 · Forces, energy &amp; electricity</span></div>
+<div class="mod"><b>10 maps</b><span>Module 9 · Earth, waves &amp; space</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="col">
+<h2 style="text-align:center">How it’s used day to day</h2>
+<img src="/assets/teacher.jpg" alt="A teacher in a science classroom holding up a colourful mind map" loading="lazy" style="max-width:520px;width:100%;align-self:center;border-radius:22px;box-shadow:0 12px 32px rgba(26,39,71,.14)">
+<div class="tabs"><button class="tab" data-set="teacher" aria-pressed="true">👩‍🏫 I’m a teacher</button><button class="tab" data-set="parent" aria-pressed="false">👪 I’m a parent</button></div>
+<div data-who="teacher">
+<div class="use"><h3>In class</h3><p>Project the map or hand it out to close a lesson with one clear summary.</p></div>
+<div class="use"><h3>For revision</h3><p>Give students the maps for a unit as their revision pack.</p></div>
+<div class="use"><h3>For tutoring</h3><p>Start each session from the map and spend the time on what the student gets wrong.</p></div></div>
+<div data-who="parent">
+<div class="use"><h3>At homework time</h3><p>Open the map together and you’re both looking at the same clear explanation in a minute.</p></div>
+<div class="use"><h3>Before a test</h3><p>Print the maps for that unit and revise from a few pages instead of a whole chapter.</p></div>
+<div class="use"><h3>To catch up</h3><p>Missed a lesson? The map fills the gap in their notes.</p></div></div>
+</div>
+</section>
+
+<section class="blue">
+<div class="col">
+<h2 style="text-align:center">Order now and get 3 free bonuses</h2>
+<p style="font-size:17px;text-align:center">Included with your order at no extra cost.</p>
+<div class="bonus"><img src="/assets/bonus1.png" alt="Practice Workbook cover" loading="lazy"><div><span class="tagb">🎁 BONUS 1</span><h3 style="font-size:20px">Practice workbook</h3><p>Label-the-diagram tasks and short questions for every module, with answers.</p><span class="tagb">FREE with your order</span></div></div>
+<div class="bonus"><img src="/assets/bonus2.png" alt="Periodic Table and Equation Sheet cover" loading="lazy"><div><span class="tagb">🎁 BONUS 2</span><h3 style="font-size:20px">Periodic table &amp; equation sheet</h3><p>A printable periodic table and every key equation with its units.</p><span class="tagb">FREE with your order</span></div></div>
+<div class="bonus"><img src="/assets/bonus3.png" alt="Key-Word Flashcards cover" loading="lazy"><div><span class="tagb">🎁 BONUS 3</span><h3 style="font-size:20px">200 key-word flashcards</h3><p>Print, cut and test yourself on the terms that come up most.</p><span class="tagb">FREE with your order</span></div></div>
+</div>
+</section>
+
+<section class="cream">
+<div class="col">
+<h2 style="text-align:center">This is for you if…</h2>
+<div class="tabs"><button class="tab" data-set="teacher" aria-pressed="true">👩‍🏫 I’m a teacher</button><button class="tab" data-set="parent" aria-pressed="false">👪 I’m a parent</button></div>
+<div data-who="teacher"><div>✅ You teach or tutor science to 11–16 year olds.</div><div>✅ You’re tired of making summary sheets from scratch every year.</div><div>✅ You want visual material ready to print or project tomorrow.</div></div>
+<div data-who="parent"><div>✅ You want to help with science homework without relearning it all.</div><div>✅ Your child does better with pictures than with pages of text.</div><div>✅ You want one clear place to revise from before every test.</div></div>
+</div>
+</section>
+
+<section class="blue" id="price">
+<div class="offer">
+<div style="align-self:center;background:#FEE2E2;color:#991B1B;font-weight:800;font-size:13px;border-radius:999px;padding:6px 14px">🔥 LAUNCH PRICE</div>
+<h2 style="font-size:30px;text-align:center">Everything you get today</h2>
+<div style="display:flex;justify-content:center;align-items:flex-end;gap:8px"><img src="/assets/bonus1.png" alt="" style="width:30%;max-width:150px"><img src="/assets/bonus2.png" alt="" style="width:30%;max-width:150px"><img src="/assets/bonus3.png" alt="" style="width:30%;max-width:150px"></div>
+<div style="border-bottom:1px dashed #CBD5E1;padding-bottom:12px"><b style="color:#1A2747">✅ The Science Atlas: 100 maps</b><div class="muted">100 maps · biology, chemistry, physics, Earth &amp; space · diagrams and key words on every page · phone, computer or print · instant lifetime access</div></div>
+<div class="row"><span>🎁 Bonus 1 · Practice workbook</span><b style="color:#047857">FREE</b></div>
+<div class="row"><span>🎁 Bonus 2 · Periodic table &amp; equation sheet</span><b style="color:#047857">FREE</b></div>
+<div class="row"><span>🎁 Bonus 3 · 200 flashcards</span><b style="color:#047857">FREE</b></div>
+<div style="text-align:center"><div class="muted" style="font-size:15px">Today</div><div class="price" style="font-size:60px">£22.23</div><div class="muted" style="margin-top:6px">One-time payment · no subscription</div></div>
+<a class="cta" href="https://mentora.ao/produto/be06bd0c-7874-4877-9f85-25aa8935baae" style="font-size:17px">I WANT THE 100 MAPS + 3 BONUSES →</a>
+<div class="trust muted" style="font-size:13px"><span>🛡️ 30-day guarantee</span><span>🔒 Secure checkout</span><span>📩 Sent to your email</span></div>
+</div>
+</section>
+
+<section style="padding:48px 20px">
+<div class="col center" style="max-width:640px;gap:10px">
+<div style="background:#D1FAE5;color:#065F46;font-weight:800;font-size:13px;border-radius:999px;padding:6px 14px">30-DAY GUARANTEE</div>
+<h2 style="font-size:30px">30-day money-back guarantee</h2>
+<p>Buy it, open it and look through it with your child or your class. If it isn’t for you, email us within 30 days for a full refund.</p>
+</div>
+</section>
+
+<section class="blue">
+<div class="col" style="gap:10px">
+<h2 style="text-align:center;margin-bottom:8px">Frequently asked questions</h2>
+<div class="faqh">IF YOU TEACH OR TUTOR</div>
+<details><summary>Which subjects does it cover?</summary><p>Working scientifically, biology, chemistry, physics and Earth &amp; space, in 9 modules.</p></details>
+<details><summary>Can I use it with my students?</summary><p>Yes, you can print or project it for your own classes and tutoring students. Please don’t share the files publicly.</p></details>
+<details><summary>Which ages is it for?</summary><p>Students aged about 11 to 16 (Year 7 to Year 11).</p></details>
+<div class="faqh">IF YOU’RE A MUM OR DAD</div>
+<details><summary>Do I need to know science to use it?</summary><p>No. Every map explains the topic from the start in plain language.</p></details>
+<details><summary>How do I receive it?</summary><p>By email, right after payment. Nothing is posted.</p></details>
+<details><summary>What if it isn’t right for us?</summary><p>Contact us within 30 days of your purchase for a full refund.</p></details>
+</div>
+</section>
+
+<section style="padding:64px 20px 120px">
+<div class="col center">
+<h2>The <span class="hl">simplest way</span> to learn and teach science</h2>
+<a class="cta" href="https://mentora.ao/produto/be06bd0c-7874-4877-9f85-25aa8935baae">I WANT THE 100 MAPS FOR £22.23 →</a>
+<div class="muted">30-day guarantee · instant access</div>
+</div>
+</section>
+
+<footer>
+<!-- TODO: add the support email here --><div>Questions? Contact us using the details on your purchase receipt.</div>
+<div>© 2026 The Science Atlas · Payments processed by Mentora</div>
+</footer>
+
+<div class="sticky"><div style="line-height:1.25"><div style="font-size:14px;color:#1A2747">Today <strong>£22.23</strong></div><div style="font-size:12px;color:#5B6680">+ 3 free bonuses</div></div><a href="https://mentora.ao/produto/be06bd0c-7874-4877-9f85-25aa8935baae">GET IT →</a></div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){var w=b.dataset.set;document.body.className=w;document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-pressed',t.dataset.set===w)})})});
+function slide(d){var t=document.getElementById('track');t.scrollBy({left:d*316,behavior:'smooth'})}
+
+// Meta Pixel
+var PIXEL_ID='1463336722592069';
+function loadPixel(){
+  if(window.fbq) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init',PIXEL_ID);
+  fbq('track','PageView');
+  fbq('track','ViewContent',{content_name:'The Science Atlas',value:22.23,currency:'GBP'});
+}
+loadPixel();
+// InitiateCheckout on every buy button (sent only if the pixel is loaded)
+document.querySelectorAll('a[href*="mentora.ao/produto"]').forEach(function(a){
+  a.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout',{content_name:'The Science Atlas',value:22.23,currency:'GBP'})}});
+});
+</script>
+</body>
+</html>
