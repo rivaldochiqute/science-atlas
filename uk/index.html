@@ -68,6 +68,23 @@ footer{border-top:1px solid #E2E8F0;padding:24px 20px 96px;text-align:center;fon
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E2E8F0;box-shadow:0 -6px 20px rgba(26,39,71,.08);padding:10px 16px;display:flex;justify-content:center;align-items:center;gap:16px;z-index:10}
 .sticky a{background:#047857;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:800;font-size:15px}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1639491251308278');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1639491251308278&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body class="teacher">
 
@@ -237,16 +254,8 @@ footer{border-top:1px solid #E2E8F0;padding:24px 20px 96px;text-align:center;fon
 document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){var w=b.dataset.set;document.body.className=w;document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-pressed',t.dataset.set===w)})})});
 function slide(d){var t=document.getElementById('track');t.scrollBy({left:d*316,behavior:'smooth'})}
 
-// Meta Pixel
-var PIXEL_ID='1463336722592069';
-function loadPixel(){
-  if(window.fbq) return;
-  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init',PIXEL_ID);
-  fbq('track','PageView');
-  fbq('track','ViewContent',{content_name:'The Science Atlas',value:22.23,currency:'GBP'});
-}
-loadPixel();
+// Extra Meta Pixel events (base code is in <head>)
+fbq('track','ViewContent',{content_name:'The Science Atlas',value:22.23,currency:'GBP'});
 // InitiateCheckout on every buy button (sent only if the pixel is loaded)
 document.querySelectorAll('a[href*="mentora.ao/produto"]').forEach(function(a){
   a.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout',{content_name:'The Science Atlas',value:22.23,currency:'GBP'})}});
